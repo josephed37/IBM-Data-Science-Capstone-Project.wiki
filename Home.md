@@ -5,6 +5,13 @@ Welcome to the IBM-Data-Science-Capstone-Project wiki!
 ## Overview
 This project involves analyzing and predicting the success of SpaceX Falcon 9 rocket launches using data collected from various sources. The project is divided into four modules, each focusing on different aspects of the analysis, from data collection to predictive modeling.
 
+Install Necessary Libraries
+- matplotlib
+- seaborn
+- numpy and pandas
+- scikit-learn
+- folium 
+
 ## Module 1: Data Collection and Wrangling
 1. **Accessing SpaceX API**: Fetch launch data using the SpaceX API.
 2. **Web Scraping**: Scrape Wikipedia for Falcon 9 launch history.
